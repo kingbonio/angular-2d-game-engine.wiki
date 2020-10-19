@@ -6,6 +6,9 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/sh
 https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/area/enums/area-exit-status.ts
 https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/interfaces/iarea-exits.ts
 
+---
+
+### Creating a room with a locked door that can only be opened by a specific `Key Item`
 
 Maps in this engine are designed to be a list of rooms which are connected to other rooms via their properties.
 
@@ -19,6 +22,7 @@ We write this in a JavaScript object where the "key" is a room number and the "v
         west: null,
     } as IAreaExits
 ```
+**Leave directions as `null` if you do not want to generate a door for this direction**
 
 You can see that the number `1` is the room number, and inside the object (`{...}`) are properties named after navigational directions (`north`, `east` etc.). 
 
@@ -32,4 +36,17 @@ Here we have an example where the direction is made up of 5 properties, `directi
 * `itemReferenceNeeded` <- This is the unique ID of the `Key Item` you need equipped to unlock this door. Here we have generated a random GUID (You can generate these here: https://www.uuidgenerator.net/guid). This reference must match the reference you will see on the `Key Item` in the Creating Items page.
 * `keyColourNeeded` <- This is for the text which will display when you attempt to open the door without the correct key as your `Active Item`.
 
-Note that these objects ({...}) must satisfy the `IAreaExits` interface or the build will fail. This is available here: https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/interfaces/iarea-exits.ts
+---
+
+### Creating a room that has doors to other areas but are not locked
+
+    4: {
+        north: { direction: Direction.N, destination: 5, status: AreaExitStatus.closed, itemReferenceNeeded: "", keyColourNeeded: "" },
+        east: null,
+        south: { direction: Direction.S, destination: 3, status: AreaExitStatus.closed, itemReferenceNeeded: "", keyColourNeeded: "" },
+        west: null,
+    } as IAreaExits,
+
+You can see above that we have destinations in the `destination` property, but we have `AreaExitStatus` set to `closed` instead of `locked` and `itemReferenceNeeded` and `keyColourNeeded` are both set to `""`, this means that there will be no lock on this door and you can open this with any or no `Key Item` equipped.
+
+**Note that these objects ({...}) must satisfy the `IAreaExits` interface or the build will fail. This is available here: https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/interfaces/iarea-exits.ts**
