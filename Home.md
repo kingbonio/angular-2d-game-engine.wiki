@@ -6,3 +6,6 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup
 ## Default Controls:
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls
 
+## Creating Maps
+https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps
+
