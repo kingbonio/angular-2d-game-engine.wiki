@@ -1,0 +1,26 @@
+# Creating Your Map
+
+Maps in this engine are designed to be a list of rooms which are connected to other rooms via their properties.
+
+We write this in a JavaScript object where the "key" is a room number and the "value" is an object made up of all 4 room directions, like below:
+
+```
+    1: {
+        north: { direction: Direction.N, destination: 2, status: AreaExitStatus.locked, itemReferenceNeeded: "73c02921-f0a6-4ea1-8b24-97842ee28fb6", keyColourNeeded: "green" },
+        east: null,
+        south: null,
+        west: null,
+    } as IAreaExits
+```
+
+You can see that the number `1` is the room number, and inside the object (`{...}`) are properties named after navigational directions (`north`, `east` etc.). 
+
+Each of these directions can lead to a room and will need to be set here which rooms this room points to through those directions.
+
+Here we have an example where the direction is made up of 5 properties, `direction`, `destination`, `status`, `itemReferenceNeeded` and `keyColourNeeded`. These will determine what type of door will be generated when loading the area.
+
+* `direction` <- This direction must always match the direction preceding it in the object "key" ("north"), but be of the enumerable type `Direction`. `Direction` can be found here: `src\app\game\shared\enums\direction.ts`.
+* `destination` <- This is the reference for the room this direction leads to. If we leave through the North exit of this room, we will enter room `2`.
+* `status` <- This status is the default state of the door when you first enter the room, locked, open etc, and must be of the enumerable type `AreaExitStatus`, which can be found here: `src\app\game\area\enums\area-exit-status.ts`.
+* `itemReferenceNeeded` <- This is the unique ID of the `Key Item` you need equipped to unlock this door. Here we have generated a random GUID (You can generate these here: https://www.uuidgenerator.net/guid). This reference must match the reference you will see on the `Key Item` in the Creating Items page.
+* `keyColourNeeded` <- This is for the text which will display when you attempt to open the door without the correct key as your `Active Item`.
