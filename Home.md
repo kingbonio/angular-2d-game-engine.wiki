@@ -1,14 +1,23 @@
-# Welcome to the home page for this 2D game engine
+# Welcome to the home page for the Project ngIne wiki
 
-## Local Setup
+## General
+
+### Local Setup
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup
 
-## Default Controls:
+### Default Controls:
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls
 
-## Creating Maps
+### Troubleshooting
+https://github.com/kingbonio/angular-rpg-game-engine/wiki/Troubleshooting
+
+---
+
+## Game Setup
+
+### Creating Maps
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps
 
-## Creating Rooms
+### Creating Rooms
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms
 
