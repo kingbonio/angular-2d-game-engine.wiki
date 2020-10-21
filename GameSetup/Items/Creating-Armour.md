@@ -7,9 +7,23 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/imag
 
 ---
 
+## Armour
+
+Armour is an equippable item which will determine the amount of reduciton a player or character receives when successfully being attacked.
+
+Armour can be placed on to a character in game or placed onto the player's equipped armour.
+
+Each piece of armour has a defense value which is added to calculate the total modifier for each received attack.
+
+There are limited slots to add specific pieces armour.
+
+Each piece of armour is assigned an `ArmourType` which determines which slot the armour goes in to.
+
+---
+
 ### Adding an armour item
 
-The armour JavaScript object can contain multiple armour items and appears as below:
+The `armour` JavaScript object can contain multiple armour items and appears as below:
 
 ```
 export const armour = {

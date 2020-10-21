@@ -9,6 +9,8 @@
 
 ### Direction:
 
+**Two handed controls must be enabled in settings to use these**
+
     W: Face north
     D: Face east
     S: Face south

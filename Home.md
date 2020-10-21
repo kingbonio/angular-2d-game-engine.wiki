@@ -36,3 +36,5 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Armour
 
 ### Creating Weapon Items
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Weapons
+
+### Creating Key Items

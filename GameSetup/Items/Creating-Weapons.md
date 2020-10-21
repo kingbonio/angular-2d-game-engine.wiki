@@ -8,9 +8,19 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/imag
 
 ---
 
+## Weapons
+
+Weapons are equipped to the player and characters and determine the initial damage to their opponent.
+
+The final weapon damage is calculated at the point of attacking by a weighted dice roll and by how much the armour opponent is wearing.
+
+The player and characters are able to make attacks without a weapon attached, this will use their `baseDamage` property.
+
+---
+
 ### Adding a weapon item
 
-The weapon JavaScript object can contain multiple weapon items and appears as below:
+The `weapons` JavaScript object can contain multiple weapon items and appears as below:
 
 ```
 export const weapons = {
