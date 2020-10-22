@@ -13,6 +13,10 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Troubleshooting
 
 ---
 
+## Prerequisites
+
+
+
 ## Game Setup
 
 ### Creating Maps
