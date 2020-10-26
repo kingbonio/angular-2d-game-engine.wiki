@@ -8,9 +8,19 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-co
 
 ---
 
-### Creating a room with a locked door that can only be opened by a specific `Key Item`
+## Maps
 
 Maps in this engine are designed to be a list of rooms which are connected to other rooms via their properties.
+
+We link these rooms together using the map, which determines which rooms lead to which other rooms via an `AreaExit`.
+
+Some `AreaExit`s may be locked to only be opened with a specific `Key Item`.
+
+All `AreaExit`s are closed by default until opened.
+
+---
+
+### Creating a room with a locked door that can only be opened by a specific `Key Item`
 
 We write this in a JavaScript object where the "key" is a room number and the "value" is an object made up of all 4 room directions, like below:
 

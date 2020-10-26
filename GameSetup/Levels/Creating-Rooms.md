@@ -8,6 +8,18 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/ar
 
 ---
 
+## Rooms
+
+Rooms make up the game's map, each has a fixed size and can contain objects and characters, including the player in them.
+
+Each room can be accessed via `AreaExit`s or when loading the game from start or from a save game.
+
+Each room is stored in persistent storage when accessed or opened (By opening an adjoining door in another room).
+
+Each room has its own floor tile images, `backgroundMusic` type first-entry message and `AreaElement`s, like characters and objects.
+
+---
+
 ### Creating a room with no objects or NPCs
 
 We create a room (area) as a JavaScript object and it contains details on how the room will generate when the player enters it (Be it through an `AreaExit` or when they first load the game).

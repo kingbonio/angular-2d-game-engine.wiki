@@ -6,13 +6,15 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audi
 
 ---
 
-### How background music works
+## Background Music
 
-There are two types of background music in the engine currently, "game music" and "boss music". These can be used however you wish.
+Background music is set to determine the music playing in the background of each room.
 
 When you enter a room with a different type of music to the previous room, the new music will play, otherwise the music will continue.
 
 Music files which are added will be looped until the music changes.
+
+There are two types of background music in the engine currently, "game music" and "boss music". These can be used however you wish.
 
 ---
 

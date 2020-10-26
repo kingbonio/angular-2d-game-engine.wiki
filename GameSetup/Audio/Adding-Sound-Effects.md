@@ -7,6 +7,12 @@ https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audi
 
 ---
 
+## Sound Effects
+
+Sound effects are played when the player or a character interacts with something in the game or in their inventory.
+
+---
+
 ### How sound effects work
 
 There are a finite set of sound effects that will play when the player interacts with the game:
