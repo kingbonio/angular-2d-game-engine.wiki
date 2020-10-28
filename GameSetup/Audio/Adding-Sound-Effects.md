@@ -2,7 +2,9 @@
 
 ### Files referenced:
 https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/audio/sound-effects.ts
+
 https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audio/sounds
+
 https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audio/sounds
 
 ---
@@ -17,15 +19,17 @@ Sound effects are played when the player or a character interacts with something
 
 There are a finite set of sound effects that will play when the player interacts with the game:
 
-* Walk => When the player moves successfully to another location (Typicaly footsteps)
-* Slash => When the player or another character successfully attacks another character or the player (Typically blade through meat sound)
-* Defend Slash => When the player or character successfully defends against an attack (Typically a clank of the blade on a shield)
-* Slash Miss => When the player or character fails an attack attempt (Typically a blade whooshing through the air)
-* Open Stone Door => When the player opens a door out of a room (Typically grinding of stone on stone)
-* Open Wooden Door => When the player opens an internal door (Typically wood creaking)
-* Open Chest => When the player opens an unlocked chest (Typically wood creaking)
-* Rustle Bag => When the player opens a loot bag or successfully pickpockets another character (Typically fabric moving on fabric)
-* Move Item => When an item is moved from one place to another (Typically fabric moving on fabric)
+|Sound effect description  |Sound effect name              |Description                                                                                 |Example                            |
+|---                       |---                            |---                                                                                         |---                                |
+|Walk                      |walk                           | When the player moves successfully to another location                                     |Footsteps                          |
+|Slash                     |slash                          | When the player or another character successfully attacks another character or the player  |Blade through meat sound           |
+|Defend Slash              |defendSlash                    | When the player or character successfully defends against an attack                        |A clank of the blade on a shield   |
+|Slash Miss                |slashMiss                      | When the player or character fails an attack attempt                                       |A blade whooshing through the air  |
+|Open Stone Door           |openStoneDoor                  | When the player opens a door out of a room                                                 |Grinding of stone on stone         |
+|Open Wooden Door          |openWoodenDoor                 | When the player opens an internal door                                                     |Wood creaking                      |
+|Open Chest                |openChest                      | When the player opens an unlocked chest                                                    |Wood creaking                      |
+|Rustle Bag                |rustleBag                      | When the player opens a loot bag or successfully pickpockets another character             |Fabric moving on fabric            |
+|Move Item                 |moveItem                       | When an item is moved from one place to another                                            |Wabric moving on fabric            |
 
 The references for these actions are in the enumerable object `SoundEffects`, available here: `src/app/shared/enums/sound-effects.ts`
 

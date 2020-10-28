@@ -1,9 +1,12 @@
-# Welcome to the home page for the Project ngIne wiki
+# Welcome to the Project ngIne wiki
 
 ## General
 
 ### Local Setup
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup
+
+### Play Style
+https://github.com/kingbonio/angular-rpg-game-engine/wiki/Play-Style
 
 ### Default Controls:
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls
@@ -12,15 +15,6 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Troubleshooting
 
 ---
-
-## Play Style
-
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Play-Style
-
-## Prerequisites
-
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Prerequisites
-
 
 ## Game Setup
 
@@ -52,6 +46,8 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Sound-Effects
 
 ---
 
+## Items
+
 ### Creating Armour Items
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Armour
 
@@ -68,6 +64,8 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Key-Items
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Starting-Items
 
 ---
+
+## Grid Objects
 
 ### Modifying The Player Character
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Modifying-Player

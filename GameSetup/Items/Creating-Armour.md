@@ -46,13 +46,15 @@ Each of your armour items must satisfy the interface `IInventoryItem`.
 
 The details for each property are below:
 
-* Key name (`ironHelmet`) => The name you will use after `armour.` when adding this item to character loot for example, this name must not contain spaces.
-* name (`"Iron Helmet"`) => The readable version of the item's name, which will appear in on screen during play.
-* class (`ItemClass.armour`) => The type of item this is, in this case it is always armour.
-* armourSlot (`ArmourType.head`) => The position the item will take when equipped. Refer to `ArmourType` enumerable object here: `src/app/game/item/enums/armour-type.ts` for other armour types.
-* weaponSlot (`null`) => This would be used if we were creating a weapon, we are not here, so leave this as `null`.
-* imageFilename (`"iron-helmet.png"`) => The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
-* properties (`{ defense: 12 }`) => This is where you set the strength of defense for this individual item, you will only alter the number in this property. (Number must be greater than 0).
+|Property name       |Property value         |Description                            |
+|---                 |---                    |---                                    |
+|Key name            |`ironHelmet`           | The name you will use after `armour.` when adding this item to character loot for example, this name must not contain spaces.
+|name                |`"Iron Helmet"`        | The readable version of the item's name, which will appear in on screen during play.
+|class               |`ItemClass.armour`     | The type of item this is, in this case it is always armour.
+|armourSlot          |`ArmourType.head`      | The position the item will take when equipped. Refer to `ArmourType` enumerable object here: `src/app/game/item/enums/armour-type.ts` for other armour t   
+|weaponSlot          |`null`                 | This would be used if we were creating a weapon, we are not here, so leave this as `null`.
+|imageFilename       |`"iron-helmet.png"`    | The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
+|properties          |`{ defense: 12 }`      | This is where you set the strength of defense for this individual item, you will only alter the number in this property. (Number must be greater than 0).
 
 ---
 
