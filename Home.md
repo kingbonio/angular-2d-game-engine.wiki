@@ -28,11 +28,8 @@ https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms
 
 ## Game Config
 
-### Setting Game Config
+### Setting Game Config And Defaults
 https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Config
-
-### Setting Game Defaults
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Defaults
 
 ---
 

@@ -78,7 +78,7 @@ Below is an example of an enemy which will patrol an area and has average statis
 
 |Property name                              |Property type                  |Property example value                     |Description                            |
 |---                                        |---                            |---                                        |---                                    |
-|`type`                                     |`ElementClass`                 |`ElementClass.enemy`                       |The type of character, in this case it will always be `enemy`. See [ElementClass](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/shared/enums/element-class.ts)|
+|`type`                                     |`ElementClass`                 |`ElementClass.enemy`                       |The type of Grid Object, in this case it will always be `enemy`. See [ElementClass](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/shared/enums/element-class.ts)|
 |`elementProperties`                        |`object`                       |n/a                                        |Contains data about the enemy.|
 |`elementProperties.id`                     |`string`                       |`"cbdd6e52-dc3e-4059-b9b6-e231fdd775a1"`   |The unique reference for the enemy, this must be unique and is recommended to be a randomly generated GUID.|
 |`elementProperties.maxHp`                  |`number`                       |`30`                                       |The starting hitpoints of the enemy.|
