@@ -44,7 +44,7 @@
 
 ### [Creating Key Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Key-Items)
 
-### [Creating Starting Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Starting-Items)
+### [Creating Starting Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Starting-Items)
 
 ---
 
