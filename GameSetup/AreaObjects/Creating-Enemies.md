@@ -2,26 +2,26 @@
 
 ## Enemies
 
-Enemies are a character type in the game engine and are designed to attack the player if they spot them or detect a pickpocket attempt.
+Enemies are a Character type in the game engine and are designed to attack the Player Character if they spot them or detect a Pickpocket attempt.
 
-The character can respond to speech with a sleeping response or a normal speech response when spoken to.
+The Character can respond to speech with a sleeping response or a normal speech response when spoken to.
 
-We place the characters into areas which will be loaded when the player first enters the area. If a player leaves the area with the enemy in, the enemy will maintain their position and state until the player returns to that area.
+We place the Characters into Areas which will be loaded when the Player Character first enters the area. If the Player Character leaves the Area with the Enemy in, the Enemy will maintain their position and State until the Player Character returns to that area.
 
 We have multiple different starting states of enemies which can be found in the enumerable object `CharacterState`.
 
-Please refer to the [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States.md) wiki page for details on how characters in these states behave.
+Please refer to the [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States.md) wiki page for details on how Characters in these States behave.
 
-We have individual enemy objects per area file as they need to have specific properties which cannot easily be abstracted.
+We have individual Enemy objects per area file as they need to have specific properties which cannot easily be abstracted.
 
-Enemies currently have a view area of 1 location ahead, i.e. the 3 locations in front; diagonally forward-left, diagonally forward-right and straight in front of them. If the player steps into one of these locations, and the enemy is not asleep, the enemy will switch into hunting mode and hunt the player until it has either lost sight of the player for a set amount of turns, or becomes low on health enough for it to try to escape.
+Enemies currently have a view area of 1 Grid Location ahead, i.e. the 3 Grid Locations in front; diagonally forward-left, diagonally forward-right and straight in front of them. If the Player Character steps into one of these Grid Locations, and the Enemy is not asleep, the Enemy will switch into hunting mode and hunt the player until it has either lost sight of the Player Character for a set amount of turns, or becomes low on health enough for it to try to escape.
 
 
 ### Creating an enemy in an area
 
-Each enemy is an object in the area file they appear in, with coordinates and equipment, loot, and characteristics.
+Each Enemy is a Grid Object in the area file they appear in, with coordinates and equipment, loot, and characteristics.
 
-Below is an example of an enemy which will patrol an area and has average statistics and equipment. It also holds a green key, necessary to unlock a door which requires it.
+Below is an example of an Enemy which will patrol an area and has average statistics and equipment. It also holds a green key, necessary to unlock an Area Exit which requires it.
 
 ```
         {
@@ -79,10 +79,10 @@ Below is an example of an enemy which will patrol an area and has average statis
 |Property name                              |Property type                  |Property example value                     |Description                            |
 |---                                        |---                            |---                                        |---                                    |
 |`type`                                     |`ElementClass`                 |`ElementClass.enemy`                       |The type of Grid Object, in this case it will always be `enemy`. See [ElementClass](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/shared/enums/element-class.ts)|
-|`elementProperties`                        |`object`                       |n/a                                        |Contains data about the enemy.|
-|`elementProperties.id`                     |`string`                       |`"cbdd6e52-dc3e-4059-b9b6-e231fdd775a1"`   |The unique reference for the enemy, this must be unique and is recommended to be a randomly generated GUID.|
-|`elementProperties.maxHp`                  |`number`                       |`30`                                       |The starting hitpoints of the enemy.|
-|`elementProperties.baseDamage`             |`number`                       |`2`                                        |The base amount of damage of the character's attack calculated if the enemy is not holding any weapons.|
+|`elementProperties`                        |`object`                       |n/a                                        |Contains data about the Enemy.|
+|`elementProperties.id`                     |`string`                       |`"cbdd6e52-dc3e-4059-b9b6-e231fdd775a1"`   |The unique reference for the Enemy, this must be unique and is recommended to be a randomly generated GUID.|
+|`elementProperties.maxHp`                  |`number`                       |`30`                                       |The starting hitpoints of the Enemy.|
+|`elementProperties.baseDamage`             |`number`                       |`2`                                        |The base amount of damage of the Character's attack calculated if the enemy is not holding any weapons.|
 |`elementProperties.lowHealthThreshold`     |`number`                       |`18`                                       |If an enemy is reduced to current HP below this threshold, they automatically go into `CharacterState.afraid` state.|
 |`elementProperties.attackPauseDuration`    |`number`                       |`1`                                        |The number of turns in `Combat Mode` which the enemy will pause for before making their next move.|
 |`elementProperties.name`                   |`string`                       |`"Gary The Dick"`                          |The name which will be referenced in-game, typically in the dialogue area.|
