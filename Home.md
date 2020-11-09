@@ -1,88 +1,63 @@
-# Welcome to the home page for the Project ngIne wiki
+# Welcome to the Project ngIne wiki
 
 ## General
 
-### Local Setup
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup
+### [Local Setup](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup)
 
-### Default Controls:
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls
+### [Play Style](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Play-Style)
 
-### Troubleshooting
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Troubleshooting
+### [Default Controls](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Default-Controls)
+
+### [Troubleshooting](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Troubleshooting)
 
 ---
 
-## Play Style
-
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Play-Style
-
-## Prerequisites
-
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Prerequisites
-
-
 ## Game Setup
 
-### Creating Maps
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps
+### [Creating Maps](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps)
 
-### Creating Rooms
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms
+### [Creating Rooms](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms)
 
 ---
 
 ## Game Config
 
-### Setting Game Config
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Config
-
-### Setting Game Defaults
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Defaults
+### [Setting Game Config And Defaults](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Setting-Config)
 
 ---
 
 ## Audio
 
-### Adding Background Music
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Background-Music
+### [Adding Background Music](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Background-Music)
 
-### Adding Sound Effects
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Sound-Effects
+### [Adding Sound Effects](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Sound-Effects)
 
 ---
 
-### Creating Armour Items
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Armour
+## Items
 
-### Creating Weapon Items
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Weapons
+### [Creating Armour Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Armour)
 
-### Creating Potions
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Potions
+### [Creating Weapon Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Weapons)
 
-### Creating Key Items
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Key-Items
+### [Creating Potions](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Potions)
 
-### Creating Starting Items
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Starting-Items
+### [Creating Key Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Key-Items)
+
+### [Creating Starting Items](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Starting-Items)
 
 ---
 
-### Modifying The Player Character
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Modifying-Player
+## Grid Objects
 
-### Creating Enemies
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Enemies
+### [Modifying The Player Character](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Modifying-Player)
 
-### Creating NPCs
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-NPCs
+### [Creating Enemies](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Enemies)
 
-### Creating Lootable Objects
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Lootable-Objects
+### [Creating NPCs](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-NPCs)
 
-### Creating Internal Doors
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Internal-Doors
+### [Creating Lootable Objects](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Lootable-Objects)
 
-### Creating Obstructions
-https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Obstructions
+### [Creating Internal Doors](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Internal-Doors)
+
+### [Creating Obstructions](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Obstructions)

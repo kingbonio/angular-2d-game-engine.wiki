@@ -1,13 +1,5 @@
 # Creating Weapons
 
-### Files referenced:
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/items/weapons.ts
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/weapon-type.ts
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/weapon-type.ts
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/weapon
-
----
-
 ## Weapons
 
 Weapons are equipped to the player and characters and determine the initial damage to their opponent.
@@ -43,13 +35,15 @@ Each of your weapon items must satisfy the interface `IInventoryItem`.
 
 The details for each property are below:
 
-* Key name (`axe`) => The name you will use after `weapons.` when adding this item to character loot for example, this name must not contain spaces.
-* name (`"Axe"`) => The readable version of the item's name, which will appear in on screen during play.
-* class (`ItemClass.weapon`) => The type of item this is, in this case it is always weapon.
-* armourSlot (`null`) => This would be used if we were creating armour, we are not here, so leave this as `null`.
-* weaponSlot (`WeaponTypes.primary`) => The position the item will take when equipped. **Currently you should only use `primary`**. Refer to `WeaponType` enumerable object here: `src/app/game/item/enums/weapon-type.ts` for other weapon types.
-* imageFilename (`"axe.png"`) => The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
-* properties (`{ damage: 12 }`) => This is where you set the strength of attack for this individual item, you will only alter the number in this property. (Number must be greater than 0).
+|Property name       |Property type         |Property example value |Description
+|---                 |---                   |---                    |---
+|Key name            |n/a                   |`axe`                  |The name you will use after `weapons.` when adding this item to character loot for example, this name must not contain spaces.
+|name                |`string`              |`"Axe"`                |The readable version of the item's name, which will appear in on screen during play.
+|class               |`ItemClass`           |`ItemClass.weapon`     |The type of item this is, in this case it is always weapon.
+|armourSlot          |`ArmourType`          |`null`                 |This would be used if we were creating armour, we are not here, so leave this as `null`.
+|weaponSlot          |`WeaponType`          |`WeaponTypes.primary`  |The position the item will take when equipped. **Currently you should only use `primary`**. Refer to `WeaponType` enumerable object here: [WeaponType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/weapon-type.ts) for other weapon types.
+|imageFilename       |`string`              |`"axe.png"`            |The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
+|properties          |`object`              |`{ damage: 12 }`       |This is where you set the strength of attack for this individual item, you will only alter the number in this property. (Number must be greater than 0).
 
 ---
 
@@ -57,4 +51,4 @@ The details for each property are below:
 
 All item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
 
-Copy or move your image file into the directory `src/assets/images/items/weapon` and the filename should match exactly the `imageFilename` property in the weapon object you're creating, as above.
+Copy or move your image file into the directory [Weapon Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/weapon) and the filename should match exactly the `imageFilename` property in the weapon object you're creating, as above.

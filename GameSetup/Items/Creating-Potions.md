@@ -1,13 +1,5 @@
 # Creating Potions
 
-### Files referenced:
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game-config/items/potions.ts
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/potion
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/potion-type.ts
-https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/potion-effect-type.ts
-
----
-
 ## Potions
 
 Potions have the power to alter the player's abilities.
@@ -53,14 +45,19 @@ Each of your potions must satisfy the interface `IInventoryItem`.
 
 The details for each property are below:
 
-* Key name (`smallArmourBuff`) => The name you will use after `potions.` when adding this item to character loot for example, this name must not contain spaces.
-* name (`"Small Armour Buff"`) => The readable version of the potion's name, which will appear in on screen during play.
-* class (`ItemClass.potion`) => The type of item this is, in this case it is always potion.
-* type (`PotionType.healing`) => The type of potion from the enumerable object `PotionType` available here: `src/app/game/item/enums/potion-type.ts`.
-* armourSlot (`null`) => This would be used if we were creating armour, we are not here, so leave this as `null`.
-* weaponSlot (`null`) => This would be used if we were creating a weapon, we are not here, so leave this as `null`.
-* imageFilename (`"red-door-key.png"`) => The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
-* properties (`{effectType: PotionEffectType.healing, effectAmount: 20}`) => `effectType` is from the enumerable object `PotionEffectType` available here: `src/app/game/item/enums/potion-effect-type.ts`. `effectAmount` is by how much you will heal up to the player's maximum.
+|Property name              |Property type          |Property example value         |Description
+|---                        |---                    |---                            |---
+|Key name                   |n/a                    |`smallArmourBuff`              |The name you will use after `potions.` when adding this item to character loot for example, this name must not contain spaces and only be made of letters.
+|name                       |`string`               |`"Small Armour Buff"`          |The readable version of the potion's name, which will appear in on screen during play.
+|class                      |`ItemClass`            |`ItemClass.potion`             |The type of item this is, in this case it is always potion.
+|type                       |`PotionType.`          |`PotionType.healing`           |The type of potion from the enumerable object `PotionType` available here: [PotionType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/potion-type.ts).
+|armourSlot                 |`ArmourTypes`          |`null`                         |This would be used if we were creating armour, we are not here, so leave this as `null`.
+|weaponSlot                 |`WeaponTypes`          |`null`                         |This would be used if we were creating a weapon, we are not here, so leave this as `null`.
+|imageFilename              |`string`               |`"health-potion.png"`          |The location of the image file to be used when displaying this item. ALl im
+|properties                 |`object`               |`object`                       |Details regarding the potion's effects and effectiveness.
+|properties.effectType      |`PotionEffectType`     |`PotionEffectType.healing`     |This will determine what type of Potion this is, from the enum `PotionEffectType`.
+|properties.effectAmount    |`number`               |`20`                           |The amount that the player character's affected statistic will be changed by.
+|properties.effectDuration  |`number`               |n/a                            |The time that a "buff" type potion will last for (Do not use this property for healing potions).
 
 ---
 
@@ -115,4 +112,4 @@ An example of an invisibility potion is below:
 
 All item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
 
-Copy or move your image file into the directory `src/assets/images/items/key-item` and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.
+Copy or move your image file into the directory [Potion Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/potion) and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.
