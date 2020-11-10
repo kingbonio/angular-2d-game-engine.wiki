@@ -51,10 +51,9 @@ The images will display in the bottom-right of the Character's image on screen.
 |`hunting.svg`          |`CharacterState.hunting`
 |`patrolling.svg`       |`CharacterState.patrolling`
 |`returning.svg`        |`CharacterState.returningToPosition`
-|`visibility.svg`       |`CharacterState.`
+|`still.svg`            |`CharacterState.still`
+|`walking.svg`          |`CharacterState.walkingPath`
 |`wandering.svg`        |`CharacterState.wandering`
-
-// TODO
 
 ---
 

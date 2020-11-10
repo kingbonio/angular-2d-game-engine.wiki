@@ -26,7 +26,9 @@
 
 ---
 
-## Audio
+## Assets
+
+### [Setting Images](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Images)
 
 ### [Adding Background Music](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Background-Music)
 
@@ -48,7 +50,7 @@
 
 ---
 
-## Grid Objects
+## Grid Elements
 
 ### [Modifying The Player Character](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Modifying-Player)
 

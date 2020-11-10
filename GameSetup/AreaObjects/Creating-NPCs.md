@@ -2,26 +2,26 @@
 
 ## NPCs
 
-NPCs are a character type in the game engine and will attack the player if they are attacked or detect a pickpocket attempt.
+NPCs are a Character type in the game engine and will attack the Player Character if they are attacked or detect a Pickpocket attempt.
 
-The character can respond to speech with a sleeping response or a normal speech response when spoken to.
+The Character can respond to Speech with a sleeping response or a normal speech response when Spoken to.
 
-We place the characters into areas which will be loaded when the player first enters the area. If a player leaves the area with the NPC in, the NPC will maintain their position and state until the player returns to that area.
+We place the Characters into Areas which will be loaded when the Player Character first enters the Area. If the Player Character leaves the Area with the NPC in, the NPC will maintain their position and State until the Player Character returns to that Area.
 
-We have multiple different starting states of NPCs which can be found in the enumerable object `CharacterState`.
+We have multiple different starting States of NPCs which can be found in the enumerable object `CharacterState`.
 
-Please refer to the [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States.md) wiki page for details on how characters in these states behave.
+Please refer to the [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States.md) wiki page for details on how Characters in these States behave.
 
-We have individual NPC objects per area file as they need to have specific properties which cannot easily be abstracted.
+We have individual NPC objects per Area file as they need to have specific properties which cannot easily be abstracted.
 
-NPCs currently have a view area of 1 location ahead, i.e. the 3 locations in front; diagonally forward-left, diagonally forward-right and straight in front of them. If the NPC is hunting the player it will hunt the player until it has either lost sight of the player for a set amount of turns, or becomes low on health enough for it to try to escape.
+NPCs currently have a view area of 1 Grid Location ahead, i.e. the 3 Grid Locations in front; diagonally forward-left, diagonally forward-right and straight in front of them. If the NPC is hunting the Player Character it will hunt the Player Character until it has either lost sight of the Player Character for a set amount of turns, or becomes low on health enough for it to try to escape.
 
 
 ### Creating an NPC in an area
 
-Each NPC is an object in the area file they appear in, with coordinates and equipment, loot, and characteristics.
+Each NPC is a Grid ELement in the Area file they appear in, with coordinates and equipment, loot, and characteristics.
 
-Below is an example of an NPC which will patrol an area and has average statistics and equipment. It also holds a green key, necessary to unlock a door which requires it.
+Below is an example of an NPC which will stand still in a Grid Location and has average statistics and equipment. It also holds Items in its loot.
 
 ```
         {
