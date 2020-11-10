@@ -56,6 +56,8 @@
 
 ### [Creating NPCs](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-NPCs)
 
+### [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States)
+
 ### [Creating Lootable Objects](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Lootable-Objects)
 
 ### [Creating Internal Doors](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Internal-Doors)

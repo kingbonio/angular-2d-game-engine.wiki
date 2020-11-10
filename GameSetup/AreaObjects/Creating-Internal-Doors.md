@@ -49,3 +49,10 @@ An example of an internal door's object structure is below:
 |`startingPositionY`                        |`string`                       |`"d"`                                      |The "Y" coordinate used to determine the starting location.|
 |`startingPositionX`                        |`number`                       |`7`                                        |The "X" coordinate used to determine the starting location.|
 
+---
+
+### How to add image files
+
+All Internal Door images must be 80 pixels tall and 80 pixels wide (80x80) and must be of format `.png`.
+
+Copy or move your image file into the directory [Elements Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/elements) and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.

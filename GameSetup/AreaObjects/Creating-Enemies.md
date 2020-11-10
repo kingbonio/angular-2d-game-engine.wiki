@@ -107,3 +107,11 @@ Below is an example of an Enemy which will patrol an area and has average statis
 |`elementProperties.startingLocation`       |`string`                       |`"d7"`                                     |The location in the area where the enemy is first placed when the area is being loaded for the first time. This is also the location the enemy will return to when in the state `returningToPosition`.|
 |`startingPositionY`                        |`string`                       |`"d"`                                      |The "Y" coordinate used to determine the starting location. Must match elementProperties.startingLocation's "Y" coordinate.|
 |`startingPositionX`                        |`number`                       |`7`                                        |The "X" coordinate used to determine the starting location. Must match elementProperties.startingLocation's "X" coordinate.|
+
+---
+
+### How to add image files
+
+All Enemy images must be 80 pixels tall and 80 pixels wide (80x80) and must be of format `.png`.
+
+Copy or move your image file into the directory [Elements Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/elements) and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.

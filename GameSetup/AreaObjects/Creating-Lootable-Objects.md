@@ -57,3 +57,11 @@ Below is an example of the object structure for a lootable object:
 |`elementProperties.loot`                   |`array` of `IInventoryItems`   |`[...]`                                    |The array of items which will be available on a successful opening of the object by the player.|
 |`startingPositionY`                        |`string`                       |`"a"`                                      |The "Y" coordinate used to determine the starting location.|
 |`startingPositionX`                        |`number`                       |`1`                                        |The "X" coordinate used to determine the starting location.|
+
+---
+
+### How to add image files
+
+All Lootable Object images must be 80 pixels tall and 80 pixels wide (80x80) and must be of format `.png`.
+
+Copy or move your image file into the directory [Elements Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/elements) and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.
