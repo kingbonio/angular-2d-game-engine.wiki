@@ -2,32 +2,32 @@
 
 ## Background Music
 
-Background music is set to determine the music playing in the background of each room.
+Background Music is set to determine the music playing in the background of each Area.
 
-When you enter a room with a different type of music to the previous room, the new music will play, otherwise the music will continue.
+When you enter an Area with a different type of music to the previous Area, the new music will play, otherwise the music will continue.
 
 Music files which are added will be looped until the music changes.
 
-There are two types of background music in the engine currently, "game music" and "boss music". These can be used however you wish.
+There are two types of Background Music in the engine currently, "game music" and "boss music". These can be used however you wish.
 
 ---
 
 ### Adding background music to your game
 
-When creating a room (see Creating Rooms) you will have the option to set the music for this room, this will be a item from the enumerable object `BackgroundMusic`.
+When creating an Area (see Creating Rooms) you will have the option to set the music for this area, this will be a option from the enumerable object `BackgroundMusic`.
 
 e.g.
 ```
     backgroundMusic: BackgroundMusic.gameMusic,
 ```
 
-Each room must have one of the background music options set in this way.
+Each Area must have one of the Background Music options set in this way.
 
 ---
 
-### Adding your own background music
+### Adding your own Background Music
 
-The background music files should be a very small file, preferably less than 2mb and should be in `.mp3` format.
+The Background Music files should be a very small file, preferably less than 2mb and should be in `.mp3` format.
 
 Place your mp3 file in to the assets folder [audio/music](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audio/music).
 

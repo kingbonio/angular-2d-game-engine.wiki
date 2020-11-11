@@ -2,94 +2,94 @@
 
 ## Core concept
 
-The engine was designed to be a single-player room-based action/adventure game engine, allowing designers to create rooms with varying content and implement puzzles and combat into these areas.
+The engine was designed to be a single-player room-based action/adventure game engine, allowing designers to create Areas with varying content and implement puzzles and combat into these Areas.
 
-The view is a bird's eye view and the rooms are made up of a grid system.
+The view is a bird's eye view and the Areas are made up of a grid system.
 
 ---
 
 ## Areas
 
-Each area is a fixed grid size and can be navigated by the player horizontally or vertically.
+Each Area is a fixed grid size and can be navigated by the Player Character horizontally or vertically.
 
-Each area can be connected to another area via an area exit, the door generated between each area can be locked, open or closed.
+Each Area can be connected to another Area via an Area Exit, the Door generated between each Area can be locked, open or closed.
 
-When the player leaves an area, the state of that area is saved and reloaded upon the player re-entering that area.
+When the Player Character leaves an Area, the state of that Area is saved and reloaded upon the Player Character re-entering that Area.
 
 ---
 
 ## Area States
 
-Each area is stored in the browser's local storage when the player visits an area and this is loaded back in to the game when the player re-enters that area.
+Each Area is stored in the browser's local storage when the Player Character visits an Area and this is loaded back in to the Game when the Player Character re-enters that Area.
 
 ---
 
 ## Save Games
 
-The player can save or load a game from three save game "slots" which are stored in the browser's local storage.
+The Player can save or load a game from three save game "slots" which are stored in the browser's local storage.
 
-The data which is saved includes states of all visited areas and their contents, the player's inventory, equipped items, statistics and the dialogue shown in the dialogue area.
+The data which is saved includes states of all visited Areas and their contents, the Player Character's inventory, equipped Items, statistics and the Dialogue shown in the Dialogue Area.
 
-Loading a game from a save slot sets all local storage of areas to be what was stored in the save game.
+Loading a game from a save slot sets all local storage of Areas to be what was stored in the save game.
 
 ---
 
 ## Characters
 
-The characters can move vertically and horizontally, but cannot pass through objects/characters in the area.
+The Characters can move vertically and horizontally, but cannot pass through Objects/Characters in the Area.
 
-In each location in the room's grid an object/character can be placed.
+In each Grid Location in the Area's grid an Object/Character can be placed.
 
-Characters can be NPCs, mild-mannered until attacked or pickpocketed and they can be Enemies, which will hunt and attack the player on sight. Each of these characters can be killed, dropping their loot if they have any.
+Characters can be NPCs, mild-mannered until Attacked or Pickpocketed and they can be Enemies, which will hunt and Attack the Player Character on sight. Each of these Characters can be killed, dropping their Loot if they have any.
 
-Characters can also be pickpocketed from behind or from the side. A failure will result in the character hunting and attacking the player. Success is determined by a dice roll and the minimum requirement is set in `playerMultipliers.stealSuccessRequirement` in the game's default config.
+Characters can also be Pickpocketed from behind or from the side. A failure will result in the Character hunting and Attacking the Player Character. Success is determined by a dice roll and the minimum requirement is set in `playerMultipliers.stealSuccessRequirement` in the Game's default config.
 
 ---
 
 ## Objects
 
-Objects can either be internal doors, lootable objects or obstructions.
+Objects can either be Internal Doors, Lootable Objects or Obstructions.
 
-Obstructions are non-interactive objects in the area. Typically these are walls
+Obstructions are non-interactive Objects in the Area. Typically these are walls.
 
-Internal doors will disappear if they are interacted with and don't require a key, or when interacted with and the player has the correct Key Item equipped to unlock it, typically a key.
+When the Player Character Interacts with an Internal Door and either has the correct Key Item, or the Door doesn't need one, the door will disappear from the Area.
 
-Lootable objects can either be locked or unlocked, but will provide an inventory style item screen to take items from when interacted with. If they are locked, the player will require the correct Key Item equipped. They can also respond with text in a dialog box which would hint to the player which item is required to unlock the object. Typically these are chests.
+Lootable Objects can either be locked or unlocked, but will provide an Inventory style Item screen to take Items from when interacted with. If they are locked, the Player Character will require the correct Key Item equipped. They can also respond with text in a dialog box which would hint to the Player which item is required to unlock the Object. Typically these are chests.
 
 ---
 
 ## Items
 
-Items can be pickpocketed from characters and taken from objects that offer it. Items can also be retrieved from lootbags, which are dropped when a character dies and they have remaining loot on them.
+Items can be Pickpocketed from Characters and taken from Objects that offer it. Items can also be retrieved from Loot Bags, which are dropped when a Character dies and they have remaining Loot on them.
 
-Items can be placed into your inventory by clicking on them, as long as the player has space in their inventory.
+Items can be placed into the Inventory by clicking on them, as long as the Player Character has space in their Inventory.
 
-Equipment (weapons/armour/key items) can be equipped by clicking on them in the inventory, any items which are currently in the equipment slot will be put back into the player's inventory.
+Equipment (Weapons/Armour/Key Items) can be equipped by clicking on them in the Inventory, any Items which are currently in the Equipment slot will be put back into the Player Character's Inventory.
 
-Potions will be consumed when they are clicked on in the inventory, some offering timed effects and some offering instant effects.
+Potions will be consumed when they are clicked on in the Inventory, some offering timed effects and some offering instant effects.
 
 ---
 
 ## Combat
 
-If a character begins hunting the player, the game will transition from "free mode", to "combat mode", which is turn-based.
+If a Character begins hunting the Player Character, the game will transition from "Free Mode", to "Combat Mode", which is turn-based.
 
-The player can either run away or stay and fight.
+The Player Character can either run away or stay and fight.
 
-If the player escapes the character's view for more than the character's set turns to hunt, then the character will return to their `startingLocation` and go back to their `startingState`.
+If the Player Character escapes the Character's view for more than the Character's set turns to hunt, then the Character will return to their `startingLocation` and go back to their `startingState`.
 
-If the player chooses to fight the character, the player can defend against or attack the character.
+If the Player Character chooses to fight the Character, the Player Character can Defend against or Attack the Character.
 
-If the player is defending when the character successfully attacks, the total attack damage calculation to the player will be reduced based on the modifier set in game config defaults (`battleMultipliers.guardMultiplier`)..
+If the Player Character is Defending when the Character successfully Attacks, the total Attack damage calculation to the Player Character will be reduced based on the modifier set in game config defaults (`battleMultipliers.guardMultiplier`)..
 
-If the character or player's attack damage calculated is 0 or less then the attack will fail and will be considered a "miss".
+If the Character or Player Character's Attack damage calculated is 0 or less then the Attack will fail and will be considered a "miss".
 
-If the character reaches a set minimum HP, called `lowHealthThreshold`, they will switch state to `CharacterState.afraid`. In this state they will try to escape the player and run in the opposite direction to them.
+If the Character reaches a set minimum HP, called `lowHealthThreshold`, they will switch State to `CharacterState.afraid`. In this State they will try to escape the Player Character and run in the opposite Direction to them.
 
-When the player kills a character the character will drop any remaining loot into a loot bag, which can be interacted with and also is passable. If the loot bag is emptied, it is removed from the area. A passable pool of blood will remain on the floor where the character died.
+When the Player Character kills a Character the Character will drop any remaining Loot into a Loot Bag, which can be Interacted with and also is passable. If the Loot Bag is emptied, it is removed from the Area. A passable pool of blood will remain on the floor where the Character died.
 
 ## Speech
 
-Characters, enemies and NPCs will have a set response (`speechResponse`) they will give when the player attempts to speak to them. Enemies will tend to attack the player if they can see them, however, NPCs will simply respond if they are not hunting the player.
+Characters, Enemies and NPCs will have a set response (`speechResponse`) they will give when the Player Character attempts to Speak to them. Enemies will tend to Attack the Player Character if they can see them, however, NPCs will simply respond if they are not hunting the Player Character.
 
 Characters will respond differently if they are asleep, responding with the text set in `sleepResponse`.

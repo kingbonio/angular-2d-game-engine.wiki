@@ -4,7 +4,7 @@
 
 This game engine is built using the Angular framework and written in Typescript (A superset of JavaScript).
 
-Although you can approach this engine without knowledge of TypeScript or Angular and just knowledge of JavaScript, it is advised you have a basic understanding of the former two.
+Although you can approach this engine without knowledge of TypeScript or Angular and just knowledge of JavaScript, it is advised you have a basic understanding of the former two as well.
 
 You will require an IDE to develop in, I recommend Visual Studio Code as this was the IDE I used to write the engine, although any IDE will be fine.
 

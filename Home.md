@@ -16,7 +16,7 @@
 
 ### [Creating Maps](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps)
 
-### [Creating Rooms](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms)
+### [Creating Areas](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Areas)
 
 ---
 

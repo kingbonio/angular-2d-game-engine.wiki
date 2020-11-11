@@ -16,9 +16,9 @@ The animations are details below:
 
 |File name              |Description
 |---                    |---        
-|`guard.svg`            |When the Player Character defends, an animation with this image will display above the Player Character.
-|`receive-attack.svg`   |When a Character, including the Player Character, successfully attacks another Character this image will display above the receiving Character.
-|`slash.svg`            |When a Character performs an attack this image will be animated above that Character.
+|`guard.svg`            |When the Player Character Defends, an animation with this image will display above the Player Character.
+|`receive-attack.svg`   |When a Character, including the Player Character, successfully Attacks another Character this image will display above the receiving Character.
+|`slash.svg`            |When a Character performs an Attack this image will be animated above that Character.
 
 The images in here must be of dimensions `80x80` and be of format `.svg`.
 
@@ -28,9 +28,9 @@ The images in here must be of dimensions `80x80` and be of format `.svg`.
 
 **You cannot add new images to this directory, only existing images may be altered.**
 
-In the `assets/images/area-exits` directory you will find image files which are used to display the double doors that connect Areas.
+In the `assets/images/area-exits` directory you will find image files which are used to display the double Doors that connect Areas.
 
-The door images are designed to have some area of transparency, which is used to show the colour Key that is needed to unlock the door.
+The Door images are designed to have some area of transparency, which is used to show the colour Key that is needed to unlock the Door.
 
 The images in here must be of dimensions `40x10`, must contain some transparency and be of format `.png`.
 
@@ -85,7 +85,7 @@ In the `assets/images/ground-effects` directory is stored images which will be u
 
 The `blood.png` file is displayed on a Grid Location where an Enemy or NPC has been killed.
 
-The `loot-bag.png` file is displayed on a Grid Location where an Enemy or NPC has been killed and has dropped any remaining loot. Once the loot is emptied from this bag, the image will be removed.
+The `loot-bag.png` file is displayed on a Grid Location where an Enemy or NPC has been killed and has dropped any remaining Loot. Once the Loot is emptied from this bag, the image will be removed.
 
 The images in here must be of dimensions `80x80` and be of format `.png`.
 

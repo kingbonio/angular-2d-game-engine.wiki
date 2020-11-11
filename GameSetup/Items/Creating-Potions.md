@@ -2,25 +2,25 @@
 
 ## Potions
 
-Potions have the power to alter the player's abilities.
+Potions have the power to alter the Player Character's abilities.
 
-There are currently 2 types of potions:
-* Healing <= Increases the character's current health up to their maximum.
-* Buff <= Adds a limited-time bonus to health, damage or armour or can make the player invisible to other characters for a limited time.
+There are currently 2 types of Potions:
+* Healing <= Increases the Character's current Health up to their maximum.
+* Buff <= Adds a limited-time bonus to Health, Damage or Armour or can make the Player Character invisible to other Characters for a limited time.
 
-Health buffs will allow the player to take damage out of the given amount until it is depleted or the timer runs out.
+Health Buffs will allow the Player Character to take damage out of the given amount until it is depleted or the timer runs out.
 
-Damage buffs will allow the player to have a temporary increase to the damage they can inflict when attacking another character.
+Damage Buffs will allow the Player Character to have a temporary increase to the damage they can inflict when Attacking another Character.
 
-Armour buffs will allow the player to have a temporary decrease to damage taken when attacked.
+Armour Buffs will allow the Player Character to have a temporary decrease to damage taken when Attacked.
 
-Invisibility potions will stop all characters from seeing the player for a limited time. If the player is being hunted when using this potion, their last known location will be the target for the hunting characters.
+Invisibility potions will stop all Characters from seeing the Player Character for a limited time. If the Player Character is being hunted when this Potion is used, their last known Grid Location will be the target for the hunting Characters.
 
 ---
 
-### Adding a "healing" potion
+### Adding a "Healing" potion
 
-The `potions` JavaScript object can contain multiple potions and appears as below:
+The `potions` JavaScript object can contain multiple Potions and appears as below:
 
 ```
 export const potions = {
@@ -39,31 +39,31 @@ export const potions = {
 };
 ```
 
-We will create potions to be used later, these can be referenced by the "key" name you give them, such as `smallHealthPotion`, preceded by `potions.`, such as `potions.smallHealthPotion`.
+We will create Potions to be used later, these can be referenced by the "key" name you give them, such as `smallHealthPotion`, preceded by `potions.`, such as `potions.smallHealthPotion`.
 
-Each of your potions must satisfy the interface `IInventoryItem`.
+Each of your Potions must satisfy the interface `IInventoryItem`.
 
 The details for each property are below:
 
 |Property name              |Property type          |Property example value         |Description
 |---                        |---                    |---                            |---
-|Key name                   |n/a                    |`smallArmourBuff`              |The name you will use after `potions.` when adding this item to character loot for example, this name must not contain spaces and only be made of letters.
-|name                       |`string`               |`"Small Armour Buff"`          |The readable version of the potion's name, which will appear in on screen during play.
-|class                      |`ItemClass`            |`ItemClass.potion`             |The type of item this is, in this case it is always potion.
-|type                       |`PotionType.`          |`PotionType.healing`           |The type of potion from the enumerable object `PotionType` available here: [PotionType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/potion-type.ts).
-|armourSlot                 |`ArmourTypes`          |`null`                         |This would be used if we were creating armour, we are not here, so leave this as `null`.
-|weaponSlot                 |`WeaponTypes`          |`null`                         |This would be used if we were creating a weapon, we are not here, so leave this as `null`.
-|imageFilename              |`string`               |`"health-potion.png"`          |The location of the image file to be used when displaying this item. ALl im
+|Key name                   |n/a                    |`smallArmourBuff`              |The name you will use after `potions.` when adding this item to Character Loot for example, this name must not contain spaces and only be made of letters.
+|name                       |`string`               |`"Small Armour Buff"`          |The readable version of the Potion's name, which will appear in on screen during play.
+|class                      |`ItemClass`            |`ItemClass.potion`             |The type of Item this is, in this case it is always Potion.
+|type                       |`PotionType.`          |`PotionType.healing`           |The type of Potion from the enumerable object `PotionType` available here: [PotionType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/potion-type.ts).
+|armourSlot                 |`ArmourTypes`          |`null`                         |This would be used if we were creating Armour, we are not here, so leave this as `null`.
+|weaponSlot                 |`WeaponTypes`          |`null`                         |This would be used if we were creating a Weapon, we are not here, so leave this as `null`.
+|imageFilename              |`string`               |`"health-potion.png"`          |The image filename to be used when displaying this item.
 |properties                 |`object`               |`object`                       |Details regarding the potion's effects and effectiveness.
 |properties.effectType      |`PotionEffectType`     |`PotionEffectType.healing`     |This will determine what type of Potion this is, from the enum `PotionEffectType`.
-|properties.effectAmount    |`number`               |`20`                           |The amount that the player character's affected statistic will be changed by.
-|properties.effectDuration  |`number`               |n/a                            |The time that a "buff" type potion will last for (Do not use this property for healing potions).
+|properties.effectAmount    |`number`               |`20`                           |The amount that the Player Character's affected statistic will be changed by.
+|properties.effectDuration  |`number`               |n/a                            |The time that a "Buff" type Potion will last for (Do not use this property for Healing Potions).
 
 ---
 
-### Adding a "buffing" potion
+### Adding a "Buffing" Potion
 
-Creating a "buffing" potion is identical to the process for making healing potions, but the `type` value is `PotionType.buff` and the `properties` object has a new `effectDuration` property, as in the example below:
+Creating a "Buffing" Potion is identical to the process for making Healing Potions, but the `type` value is `PotionType.buff` and the `properties` object has a new `effectDuration` property, as in the example below:
 
 ```
     largeArmourBuff: {
@@ -81,15 +81,17 @@ Creating a "buffing" potion is identical to the process for making healing potio
     } as IInventoryItem,
 ```
 
-* effectDuration (`10`) determines how long the buff will remain active for. This must be a number.
+|Property name              |Property type          |Property example value         |Description
+|---                        |---                    |---                            |---
+|effectDuration             |`number`               |`10`                           |Determines how long the Buff will remain active for. This must be a number.
 
 ---
 
-### Adding an "invisibility" potion
+### Adding an "InvIsibility" Potion
 
-Adding an invisibility potion is very similar to adding a buffing potion, i.e. the `type` is still `PotionType.buff` but we don't have an `effectAmount` property in the `properties` object and the `effectType` is set to `PotionEffectType.invisibility`.
+Adding an Invisibility Potion is very similar to adding a Buffing Potion, i.e. the `type` is still `PotionType.buff` but we don't have an `effectAmount` property in the `properties` object and the `effectType` is set to `PotionEffectType.invisibility`.
 
-An example of an invisibility potion is below:
+An example of an Invisibility Potion is below:
 
 ```
     invisiblityPotion: {
@@ -106,10 +108,12 @@ An example of an invisibility potion is below:
     } as IInventoryItem,
 ```
 
+**Note that these objects ({...}) must satisfy the `IInventoryItem` interface or the build will fail. This is available here: [IInventoryItem](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/interfaces/iinventory-item.ts)**
+
 ---
 
 ### How to add image files
 
-All item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
+All Item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
 
 Copy or move your image file into the directory [Potion Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/potion) and the filename should match exactly the `imageFilename` property in the key item object you're creating, as above.

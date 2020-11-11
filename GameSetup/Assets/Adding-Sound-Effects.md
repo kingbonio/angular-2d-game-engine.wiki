@@ -2,33 +2,33 @@
 
 ## Sound Effects
 
-Sound effects are played when the player or a character interacts with something in the game or in their inventory.
+Sound Effects are played when the Player Character or a Character Interacts with something in the Game or in their inventory.
 
 ---
 
 ### How sound effects work
 
-There are a finite set of sound effects that will play when the player interacts with the game:
+There are a finite set of Sound Sffects that will play when the Player Character or Character Interacts with the Game:
 
-|Sound effect description  |Sound effect name              |Example                            |Description                                                                                 |
-|---                       |---                            |---                                |---                                                                                         |
-|Walk                      |walk                           |Footsteps                          | When the player moves successfully to another location                                     |
-|Slash                     |slash                          |Blade through meat sound           | When the player or another character successfully attacks another character or the player  |
-|Defend Slash              |defendSlash                    |A clank of the blade on a shield   | When the player or character successfully defends against an attack                        |
-|Slash Miss                |slashMiss                      |A blade whooshing through the air  | When the player or character fails an attack attempt                                       |
-|Open Stone Door           |openStoneDoor                  |Grinding of stone on stone         | When the player opens a door out of a room                                                 |
-|Open Wooden Door          |openWoodenDoor                 |Wood creaking                      | When the player opens an internal door                                                     |
-|Open Chest                |openChest                      |Wood creaking                      | When the player opens an unlocked chest                                                    |
-|Rustle Bag                |rustleBag                      |Fabric moving on fabric            | When the player opens a loot bag or successfully pickpockets another character             |
-|Move Item                 |moveItem                       |Wabric moving on fabric            | When an item is moved from one place to another                                            |
+|Sound Effect description  |Sound Effect name              |Example                            |Description                                                                                 
+|---                       |---                            |---                                |---                                                                                         
+|Walk                      |walk                           |Footsteps                          | When the Player Character moves successfully to another Grid Location.
+|Slash                     |slash                          |Blade through meat sound           | When the Player Character or another Character successfully Attacks another Character or the Player Character.
+|Defend Slash              |defendSlash                    |A clank of the blade on a shield   | When the Player Character or Character successfully Defends against an Attack.
+|Slash Miss                |slashMiss                      |A blade whooshing through the air  | When the Player Character or Character fails an Attack attempt.
+|Open Stone Door           |openStoneDoor                  |Grinding of stone on stone         | When the Player Character opens a Door blocking an Area Exit.
+|Open Wooden Door          |openWoodenDoor                 |Wood creaking                      | When the Player Character opens an Internal Door.
+|Open Chest                |openChest                      |Wood creaking                      | When the Player Character opens an unlocked Lootable Object.
+|Rustle Bag                |rustleBag                      |Fabric moving on fabric            | When the Player Character opens a Loot Bag or successfully Pickpockets another Character.
+|Move Item                 |moveItem                       |Wabric moving on fabric            | When an Item is moved from one place to another.
 
-The references for these actions are in the enumerable object `SoundEffects`, available here: [SoundEffects](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/shared/enums/sound-effects.ts).enums/sound-effects.ts`
+The references for these actions are in the enumerable object `SoundEffects`, available here: [SoundEffects](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/shared/enums/sound-effects.ts)
 
 ---
 
 ### Adding your own sound effects
 
-The sound effect files should be very small files, preferably less than 20kb and should be in `.mp3` format.
+The Sound Effect files should be very small files, preferably less than 20kb and should be in `.mp3` format.
 
 Place your mp3 files in to the folder [audio/sounds](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/audio/sounds).
 
