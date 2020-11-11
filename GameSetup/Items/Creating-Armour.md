@@ -2,21 +2,21 @@
 
 ## Armour
 
-Armour is an equippable item which will determine the amount of reduction a player or character receives when successfully being attacked.
+Armour is an equippable Item which will determine the amount of reduction the Player Character or Character receives when successfully being Attacked.
 
-Armour can be placed on to a character in game or placed onto the player's equipped armour.
+Armour can be placed on to a Character in-game or placed onto the Player Character's equipped Armour.
 
-Each piece of armour has a defense value which is added to calculate the total modifier for each received attack.
+Each piece of Armour has a Defense value which is added to calculate the total modifier for each received Attack.
 
-There are limited slots to add specific pieces armour.
+There are limited slots to add specific pieces Armour.
 
-Each piece of armour is assigned an `ArmourType` which determines which slot the armour goes in to.
+Each piece of Armour is assigned an `ArmourType` which determines which slot the Armour goes in to.
 
 ---
 
 ### Adding an armour item
 
-The `armour` JavaScript object can contain multiple armour items and appears as below:
+The `armour` JavaScript object can contain multiple Armour Items and appears as below:
 
 ```
 export const armour = {
@@ -33,26 +33,28 @@ export const armour = {
 };
 ```
 
-We will create armour items to be used later, these can be referenced by the "key" name you give them, such as `ironHelmet`, preceded by `armour.`, such as `armour.ironHelmet`.
+We will create Armour Items to be used later, these can be referenced by the "key" name you give them, such as `ironHelmet`, preceded by `armour.`, such as `armour.ironHelmet`.
 
-Each of your armour items must satisfy the interface `IInventoryItem`.
+Each of your Armour Items must satisfy the interface `IInventoryItem`.
 
 The details for each property are below:
 
 |Property name       |Property type         |Property example value |Description                            |
 |---                 |---                   |---                    |---                                    |
-|Key name            |n/a                   |`ironHelmet`           | The name you will use after `armour.` when adding this item to character loot for example, this name must not contain spaces.
-|name                |`string`              |`"Iron Helmet"`        | The readable version of the item's name, which will appear in on screen during play.
-|class               |`ItemClass`           |`ItemClass.armour`     | The type of item this is, in this case it is always armour.
-|armourSlot          |`ArmourType`          |`ArmourType.head`      | The position the item will take when equipped. Refer to `ArmourType` enumerable object here: [ArmourType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/armour-type.ts) for other armour types
-|weaponSlot          |`WeaponType`          |`null`                 | This would be used if we were creating a weapon, we are not here, so leave this as `null`.
-|imageFilename       |`string`              |`"iron-helmet.png"`    | The filename for the image file which will be used to show the item on screen. (See "How to add image files" below).
-|properties          |`object`              |`{ defense: 12 }`      | This is where you set the strength of defense for this individual item, you will only alter the number in this property. (Number must be greater than 0).
+|Key name            |n/a                   |`ironHelmet`           | The name you will use after `armour.` when adding this item to Character Loot for example, this name must not contain spaces.
+|name                |`string`              |`"Iron Helmet"`        | The readable version of the Item's name, which will appear in on screen during play.
+|class               |`ItemClass`           |`ItemClass.armour`     | The type of Item this is, in this case it is always Armour.
+|armourSlot          |`ArmourType`          |`ArmourType.head`      | The position the Item will take when equipped. Refer to `ArmourType` enumerable object here: [ArmourType](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/enums/armour-type.ts) for other armour types
+|weaponSlot          |`WeaponType`          |`null`                 | This would be used if we were creating a Weapon, we are not here, so leave this as `null`.
+|imageFilename       |`string`              |`"iron-helmet.png"`    | The filename for the image file which will be used to show the Item on screen. (See "How to add image files" below).
+|properties          |`object`              |`{ defense: 12 }`      | This is where you set the strength of Defense for this individual Item, you will only alter the number in this property. (Number must be greater than 0).
+
+**Note that these objects ({...}) must satisfy the `IInventoryItem` interface or the build will fail. This is available here: [IInventoryItem](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/app/game/item/interfaces/iinventory-item.ts)**
 
 ---
 
 ### How to add image files
 
-All item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
+All Item images must be 40 pixels tall and 40 pixels wide (40x40) and must be of format `.png`.
 
 Copy or move your image file into the directory [Armour Image Files](https://github.com/kingbonio/angular-rpg-game-engine/blob/master/src/assets/images/items/armour) and the filename should match exactly the `imageFilename` property in the armour object you're creating, as above.

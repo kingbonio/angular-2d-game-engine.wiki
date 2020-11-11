@@ -6,3 +6,4 @@
 
 ### [Local Setup](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Local-Setup)
 
+### [Playable Demo](https://kingbonio.github.io/angular-rpg-game-engine)

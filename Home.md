@@ -16,7 +16,7 @@
 
 ### [Creating Maps](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Maps)
 
-### [Creating Rooms](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Rooms)
+### [Creating Areas](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Areas)
 
 ---
 
@@ -26,7 +26,9 @@
 
 ---
 
-## Audio
+## Assets
+
+### [Setting Images](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Images)
 
 ### [Adding Background Music](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Adding-Background-Music)
 
@@ -48,13 +50,15 @@
 
 ---
 
-## Grid Objects
+## Grid Elements
 
 ### [Modifying The Player Character](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Modifying-Player)
 
 ### [Creating Enemies](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Enemies)
 
 ### [Creating NPCs](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-NPCs)
+
+### [Character States](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Character-States)
 
 ### [Creating Lootable Objects](https://github.com/kingbonio/angular-rpg-game-engine/wiki/Creating-Lootable-Objects)
 
