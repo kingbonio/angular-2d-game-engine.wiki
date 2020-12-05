@@ -86,7 +86,6 @@ export default {
         allowInGameMenu: true,
         showControls: true,
         showRoomShadow: false,
-        oneHandedControls: true,
         dyslexiaFont: false,
     },
     dialogueConfig: {
@@ -152,7 +151,6 @@ export default {
 |`gameSettings.allowInGameMenu`                 |`boolean`                      |`true`                                                                                                     |Determines if the menu button (bottom-right in the UI) is available during the Game. This cannot be changed in the Settings in the Game Menu.|
 |`gameSettings.showControls`                    |`boolean`                      |`true`                                                                                                     |Determines if the touch-screen controls are shown to the Player by default.|
 |`gameSettings.showRoomShadow`                  |`boolean`                      |`false`                                                                                                    |**NOT CURRENTLY IN USE** Determines if the Area has a shadow around the inside of the walls.|
-|`gameSettings.oneHandedControls`               |`boolean`                      |`true`                                                                                                     |Determines if the Player can use the additional keyboard controls to control Player Character Direction independently of their Movement.|
 |`gameSettings.dyslexiaFont`                    |`boolean`                      |`false`                                                                                                    |Determines if the dyslexia-friendly font is used by default.|
 |`dialogueConfig`                               |`object`                       |n/a                                                                                                        |Details regarding the Dialogue Area.|
 |`dialogueConfig.dialogueLines`                 |`number`                       |`8`                                                                                                        |Determines the maximum number of Messages are visible in the Dialogue Area at any time.|
