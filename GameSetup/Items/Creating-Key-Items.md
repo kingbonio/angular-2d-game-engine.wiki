@@ -22,6 +22,7 @@ export const keyItems = {
         class: ItemClass.keyItem,
         armourSlot: null,
         weaponSlot: null,
+        gameEndTrigger: false,
         imageFileName: "red-door-key.png",
         properties: {
             keyItem: true,
@@ -44,6 +45,7 @@ The details for each property are below:
 |class               |`ItemClass`           |`ItemClass.keyItem`    |The type of Item this is, in this case it is always keyItem.
 |armourSlot          |`ArmourType`          |`null`                 |This would be used if we were creating Armour, we are not here, so leave this as `null`.
 |weaponSlot          |`WeaponType`          |`null`                 |This would be used if we were creating a Weapon, we are not here, so leave this as `null`.
+|gameEndTrigger      |`boolean`             |`false`                |When this Item is picked up by the Player Character, the game end state is triggered.
 |imageFilename       |`string`              |`"red-door-key.png"`   |The filename for the image file which will be used to show the Item on screen. (See "How to add image files" below).
 |properties          |`object`              |`{ keyItem: true }`    |We use this setting to ensure this Item is a Key Item only. This must be set this way for each Key Item.
 

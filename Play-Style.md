@@ -1,6 +1,6 @@
 # Play Style
 
-## Core concept
+## Core Concept
 
 The engine was designed to be a single-player room-based action/adventure game engine, allowing designers to create Areas with varying content and implement puzzles and combat into these Areas.
 
@@ -88,8 +88,22 @@ If the Character reaches a set minimum HP, called `lowHealthThreshold`, they wil
 
 When the Player Character kills a Character the Character will drop any remaining Loot into a Loot Bag, which can be Interacted with and also is passable. If the Loot Bag is emptied, it is removed from the Area. A passable pool of blood will remain on the floor where the Character died.
 
+---
+
 ## Speech
 
 Characters, Enemies and NPCs will have a set response (`speechResponse`) they will give when the Player Character attempts to Speak to them. Enemies will tend to Attack the Player Character if they can see them, however, NPCs will simply respond if they are not hunting the Player Character.
 
 Characters will respond differently if they are asleep, responding with the text set in `sleepResponse`.
+
+---
+
+## Game End
+
+To initiate the Game-completing pop-up the Player Character must pick up a Key Item which has the property `gameEndTrigger` set to `true`.
+
+The message to display in the pop up can be set in the game config defaults file, under `gameEndMessage`.
+
+If the Player Character dies (Goes below 1 HP) then a pop-up will appear with a message offering the Player to restart the Game. 
+
+You can set the message the Player receives in the game config defaults file under `deadMessage`.
