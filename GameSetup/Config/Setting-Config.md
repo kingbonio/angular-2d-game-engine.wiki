@@ -67,6 +67,9 @@ export default {
         consumedBuffPotion: (name, duration) => {
             return `You have consumed a ${name}, this will last for ${duration} seconds`;
         },
+        takenItem: (itemName) => {
+            return `You have picked up a ${itemName}`;
+        },
         inventoryFull: "Your inventory is full",
         stealAttemptFail: "You failed to steal from the target and you have angered them",
     },
@@ -139,6 +142,7 @@ export default {
 |`dialogue.enemyFailsAttack`                    |`function`                     |`(name) => { return `${name} failed to attack you`; }`                                                     |When an NPC or Enemy fails to Attack the Player Character, this will be displayed in the Dialogue Area.|
 |`dialogue.consumedHealthPotion`                |`function`                     |`(name, healing) => { return `You have consumed a ${name}, you have been healed by ${healing} points`; }`  |When the Player Character successfully consumes a Health Potion, this will be displayed in the Dialogue Area.|
 |`dialogue.consumedBuffPotion`                  |`function`                     |`(name, duration) => { return `You have consumed a ${name}, this will last for ${duration} seconds`; }`    |When the Player Character consumes a Buff Potion, this will be displayed in the Dialogue Area.|
+|`dialogue.takenItem`                           |`function`                     |`(itemName) => { return `You have picked up a ${itemName}`; }`                                             |When the Player transfers an Item from a Loot source to the Inventory.|
 |`dialogue.inventoryFull`                       |`string`                       |`"Your inventory is full"`                                                                                 |When the Player Character attempts to add an Item to the Player Character's Inventory but that Inventory is already full, this will be displayed in the Dialogue Area.|
 |`dialogue.stealAttemptFail`                    |`string`                       |`"You failed to steal from the target and you have angered them"`                                          |When the Player Character fails to Pickpocket an NPC or Enemy, this will be displayed in the Dialogue Area.|
 |`volumes`                                      |`object`                       |n/a                                                                                                        |Settings for the audio volumes.|
